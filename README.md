@@ -38,7 +38,9 @@ See https://github.com/phax/ph-jaxb-pom#gradle-usage for help on this specific i
 # News and noteworthy
 
 v8.1.1 - work in progress
+* Requires at least ph-commons 12.9.2
 * Removed OSGI bundling
+* Added the new class `CGenericodeVersion` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `ph-genericode-version.properties`
 
 v8.1.0 - 2025-11-16
 * Updated to ph-commons 12.1.0
